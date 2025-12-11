@@ -2,8 +2,11 @@ services:
   - type: web
     name: traffic-management
     env: python
-    buildCommand: pip install -r requirements.txt
+    buildCommand: |
+      pip install --upgrade pip
+      pip install setuptools==68.0.0 wheel==0.41.0
+      pip install -r requirements.txt
     startCommand: gunicorn app:app
     envVars:
       - key: PYTHON_VERSION
-        value: 3.9.0
+        value: 3.9.0  # Используйте 3.9 вместо 3.13

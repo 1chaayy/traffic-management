@@ -38,12 +38,13 @@
 ---
 
 ## 📁 Структура проекта
-ROAD_SAFETY_LAB/                  # Название вашего репозитория
+```bash
+traffic-management/               # Название вашего репозитория
 ├── app.py                        # Основной файл Flask-приложения
 ├── requirements.txt              # Зависимости проекта
 └── templates/
-└── index.html                # HTML-шаблон интерфейса
-text
+    └── index.html                # HTML-шаблон интерфейса
+```
 
 ---
 
@@ -52,16 +53,16 @@ text
 1. Склонировать репозиторий:
 
 ```bash
-git clone https://github.com/ВАШ_ЛОГИН/ВАШ_РЕПОЗИТОРИЙ.git
-cd ВАШ_РЕПОЗИТОРИЙ
+git clone https://github.com/1chaayy/traffic-management.git
+cd traffic-management
 
 Установить зависимости:
 
-Bashpip install -r requirements.txt
+pip install -r requirements.txt
 
 Запустить приложение:
 
-Bashpython app.py
+python app.py
 
 Открыть в браузере:
 
@@ -72,7 +73,7 @@ texthttp://127.0.0.1:5000
 
 ## 🌍 Онлайн-версия (деплой)
 Приложение развернуто на платформе PythonAnywhere и доступно по ссылке:
-👉 https://ВАШ_АККАУНТ.pythonanywhere.com/
+👉 https://yasin05.pythonanywhere.com/
 (Замените на актуальную ссылку после деплоя)
 
 ## 👨‍🎓 Авторы
